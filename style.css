@@ -377,17 +377,17 @@ img {
 
 .hero-slide-1 {
   background-image:
-    url(/hero01.png);
+    url(./hero01.png);
 }
 
 .hero-slide-2 {
   background-image:
-   url(/hero02.png);
+   url(./hero02.png);
 }
 
 .hero-slide-3 {
   background-image:
-   url(/hero03.png);
+   url(./hero03.png);
 }
 
 @keyframes heroPan {
